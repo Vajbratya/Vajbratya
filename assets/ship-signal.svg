@@ -15,8 +15,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <text class="handle" x="28" y="27">Vajbratya / 365d</text>
 <text class="range" x="872" y="27" text-anchor="end">2025-12-05 → 2026-12-04</text>
 
-<g transform="translate(28 45)"><text class="value" x="0" y="23">4,978</text><text class="label" x="0" y="40">contributions</text></g>
-<g transform="translate(286 45)"><text class="value" x="0" y="23">302</text><text class="label" x="0" y="40">active days</text></g>
+<g transform="translate(28 45)"><text class="value" x="0" y="23">4,979</text><text class="label" x="0" y="40">contributions</text></g>
+<g transform="translate(286 45)"><text class="value" x="0" y="23">303</text><text class="label" x="0" y="40">active days</text></g>
 <g transform="translate(544 45)"><text class="value" x="0" y="23">8</text><text class="label" x="0" y="40">median / active day</text></g>
 
 <line class="rule" x1="28" y1="178" x2="872" y2="178"/>
@@ -212,13 +212,13 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day" x="436.09" y="111.30" width="1.58" height="66.70" rx="0.79"><title>2026-05-30: 66 contributions</title></rect>
 <rect class="day" x="438.41" y="147.86" width="1.58" height="30.14" rx="0.79"><title>2026-05-31: 5 contributions</title></rect>
 <rect class="day" x="440.73" y="141.71" width="1.58" height="36.29" rx="0.79"><title>2026-06-01: 8 contributions</title></rect>
-<rect class="day" x="443.04" y="119.89" width="1.58" height="58.11" rx="0.79"><title>2026-06-02: 37 contributions</title></rect>
+<rect class="day" x="443.04" y="120.30" width="1.58" height="57.70" rx="0.79"><title>2026-06-02: 36 contributions</title></rect>
 <rect class="day" x="445.36" y="158.36" width="1.58" height="19.64" rx="0.79"><title>2026-06-03: 2 contributions</title></rect>
 <rect class="day" x="447.68" y="164.50" width="1.58" height="13.50" rx="0.79"><title>2026-06-04: 1 contribution</title></rect>
 <rect class="day" x="450.00" y="164.50" width="1.58" height="13.50" rx="0.79"><title>2026-06-05: 1 contribution</title></rect>
 <rect class="day" x="452.32" y="164.50" width="1.58" height="13.50" rx="0.79"><title>2026-06-06: 1 contribution</title></rect>
 <rect class="day" x="454.64" y="164.50" width="1.58" height="13.50" rx="0.79"><title>2026-06-07: 1 contribution</title></rect>
-<rect class="day" x="456.96" y="140.12" width="1.58" height="37.88" rx="0.79"><title>2026-06-08: 9 contributions</title></rect>
+<rect class="day" x="456.96" y="141.71" width="1.58" height="36.29" rx="0.79"><title>2026-06-08: 8 contributions</title></rect>
 <rect class="day" x="459.27" y="154.00" width="1.58" height="24.00" rx="0.79"><title>2026-06-09: 3 contributions</title></rect>
 <rect class="idle" x="461.59" y="177.00" width="1.58" height="1.00" rx="0.79"><title>2026-06-10: 0 contributions</title></rect>
 <rect class="day" x="463.91" y="164.50" width="1.58" height="13.50" rx="0.79"><title>2026-06-11: 1 contribution</title></rect>
@@ -397,10 +397,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="recent" x="865.04" y="164.50" width="1.58" height="13.50" rx="0.79"><title>2026-12-01: 1 contribution</title></rect>
 <rect class="idle" x="867.36" y="177.00" width="1.58" height="1.00" rx="0.79"><title>2026-12-02: 0 contributions</title></rect>
 <rect class="recent" x="869.68" y="141.71" width="1.58" height="36.29" rx="0.79"><title>2026-12-03: 8 contributions</title></rect>
-<rect class="idle" x="872.00" y="177.00" width="1.58" height="1.00" rx="0.79"><title>2026-12-04: 0 contributions</title></rect>
+<rect class="recent" x="872.00" y="154.00" width="1.58" height="24.00" rx="0.79"><title>2026-12-04: 3 contributions</title></rect>
 
 <text class="meta" x="28" y="232">36d longest streak</text>
 <text class="meta" x="244" y="232">26% weekend share</text>
-<text class="meta" x="472" y="232">164 last 30d</text>
+<text class="meta" x="472" y="232">167 last 30d</text>
 <text class="meta" x="872" y="232" text-anchor="end">peak 183 · May 25</text>
 </svg>
