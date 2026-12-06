@@ -1,22 +1,17 @@
 {
   "login": "Vajbratya",
   "range": {
-    "from": "2025-12-06",
-    "to": "2026-12-05"
+    "from": "2025-12-07",
+    "to": "2026-12-06"
   },
-  "total": 4962,
+  "total": 4952,
   "breakdown": {
-    "commits": 139,
+    "commits": 141,
     "pullRequests": 13,
     "issues": 0,
     "reviews": 0
   },
   "days": [
-    {
-      "date": "2025-12-06",
-      "count": 12,
-      "weekday": 6
-    },
     {
       "date": "2025-12-07",
       "count": 8,
@@ -1834,8 +1829,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 0,
+      "count": 2,
       "weekday": 6
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "weekday": 0
     }
   ]
 }
