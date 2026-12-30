@@ -1,10 +1,10 @@
 {
   "login": "Vajbratya",
   "range": {
-    "from": "2025-12-30",
-    "to": "2026-12-29"
+    "from": "2025-12-31",
+    "to": "2026-12-30"
   },
-  "total": 4485,
+  "total": 4454,
   "breakdown": {
     "commits": 141,
     "pullRequests": 13,
@@ -12,11 +12,6 @@
     "reviews": 0
   },
   "days": [
-    {
-      "date": "2025-12-30",
-      "count": 31,
-      "weekday": 2
-    },
     {
       "date": "2025-12-31",
       "count": 1,
@@ -1836,6 +1831,11 @@
       "date": "2026-12-29",
       "count": 2,
       "weekday": 2
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0,
+      "weekday": 3
     }
   ]
 }
